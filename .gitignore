@@ -1,0 +1,13 @@
+# Keep private diagnostics and binary downloads out of the guide.
+*.apk
+*.zip
+*.log
+*.pcap
+*.pcapng
+.env
+.env.*
+private/
+diagnostics/
+screenshots-private/
+.DS_Store
+Thumbs.db
