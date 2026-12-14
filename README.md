@@ -6,6 +6,14 @@ Get Android Auto running on a Suzuki Swift GLX Android head unit using **Open He
 
 > Tested on one Android 10 PX5/RK3368 head unit with a Samsung Galaxy A55. Both USB and hotspot-based wireless projection worked. This does not establish compatibility with every Swift, model year, or factory stereo.
 
+## Set it up with Codex or Claude
+
+**[Open the detailed AI-assisted setup guide](docs/ai-assisted-setup.md)**
+
+Connect your laptop and head unit to the same trusted Wi-Fi, enable a supported ADB connection, and use a **local Codex or Claude Code desktop session** to help complete setup. The guide includes connection checks, ready-to-copy prompts, permission guidance, and the phone steps you still need to perform.
+
+Codex on Windows was used in the original setup. The Claude instructions are an adaptation and have not been separately tested. Same Wi-Fi alone does not grant device access.
+
 ## Start here
 
 1. [Check the tested hardware and requirements](docs/compatibility.md).
